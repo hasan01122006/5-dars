@@ -16,16 +16,70 @@
     color: $color-white;
     padding-right: 125px;
 }
-.tearms{
-    align-items: center;
+.build__tearms{
     flex-direction: column;
+    width: 540px;
+    height: 346px;
 }
 .tearms__first{
     display: flex;
-    justify-content: space-between;
-    
+    justify-content: space-between; 
+    padding-bottom: 32px;   
+}
+.tearms>div>div{
+    padding-left: 15px;
+}
+.tearms__first>div>span{
+    color: $color-red;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0px;
+}
+.tearms__first>div>p{
+    padding-top: 16px;
+    font-weight: 600;
+    font-size: 15px;
+    line-height: 25px;
+    letter-spacing: 0px;
+    color: $color-white;
 }
 .tearms__second{
+    padding-bottom: 32px;  
+    display: flex;
+    justify-content: space-between;   
+}
+.tearms__second>div>span{
+    color: $color-red;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0px;
+}
+.tearms__second>div>p{
+    padding-top: 16px;
+    font-weight: 600;
+    font-size: 15px;
+    line-height: 25px;
+    letter-spacing: 0px;
+    color: $color-white;
+}
+.tearms__third{
     display: flex;
     justify-content: space-between;
+}
+.tearms__third>div>span{
+    color: $color-red;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0px;
+}
+.tearms__third>div>p{
+    padding-top: 16px;
+    font-weight: 600;
+    font-size: 15px;
+    line-height: 25px;
+    letter-spacing: 0px;
+    color: $color-white;
 }
