@@ -1,0 +1,44 @@
+.site-header{
+    background-color: $color-bacground;
+    padding: 30px 0 130px;
+}
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.header__navbar>a{
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    color: $color-white;
+    padding-left: 40px;
+}
+.navbar{
+    padding-left: 40px;
+}
+
+.header__right-part{
+   width: 500px;
+}
+.header__search-btn{
+    width: 153px;
+    height: 48px;
+    border: 2px solid $color-white;
+    border-radius: 24px;
+    background-color: transparent;
+    color: $color-white;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    transition: 0.3s;
+    
+
+    &:hover{ 
+        border: none;
+        background-color: $color-white;
+        color: $color-bacground;
+    }
+}

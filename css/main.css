@@ -1,0 +1,151 @@
+@font-face {
+  font-display: swap;
+  font-family: "Livvic";
+  font-style: normal;
+  font-weight: 600;
+  src: url("../fonts/livvic-v15-latin-600.woff2") format("woff2");
+}
+@font-face {
+  font-display: swap;
+  font-family: "Livvic";
+  font-style: normal;
+  font-weight: 700;
+  src: url("../fonts/livvic-v15-latin-700.woff2") format("woff2");
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-decoration: none;
+  font-family: "Livvic", sans-serif;
+}
+
+.container {
+  width: 1110px;
+  margin: 0 auto;
+}
+
+.site-header {
+  background-color: #014E56;
+  padding: 30px 0 130px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header__navbar > a {
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  color: white;
+  padding-left: 40px;
+}
+
+.navbar {
+  padding-left: 40px;
+}
+
+.header__right-part {
+  width: 500px;
+}
+
+.header__search-btn {
+  width: 153px;
+  height: 48px;
+  border: 2px solid white;
+  border-radius: 24px;
+  background-color: transparent;
+  color: white;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  transition: 0.3s;
+}
+.header__search-btn:hover {
+  border: none;
+  background-color: white;
+  color: #014E56;
+}
+
+.hero-back {
+  background-color: #014E56;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 150px;
+}
+
+.hero__title-first {
+  width: 450px;
+  height: 200px;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 100px;
+  letter-spacing: 0px;
+  color: white;
+}
+
+.hero__title-first > h1 > span {
+  color: #F67E7E;
+}
+
+.hero__title-second > span {
+  width: 50px;
+  height: 4px;
+  background-color: #79C8C7;
+}
+
+.hero__title-second > p {
+  width: 445px;
+  height: 112px;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  color: white;
+}
+
+.build-section {
+  background-color: #012F34;
+  align-items: center;
+}
+
+.build {
+  display: flex;
+  justify-content: space-between;
+  padding: 140px 0 140px;
+}
+
+.build__title-word {
+  width: 445px;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 48px;
+  letter-spacing: 0px;
+  color: white;
+  padding-right: 125px;
+}
+
+.tearms {
+  align-items: center;
+  flex-direction: column;
+}
+
+.tearms__first {
+  display: flex;
+  justify-content: space-between;
+}
+
+.tearms__second {
+  display: flex;
+  justify-content: space-between;
+}/*# sourceMappingURL=main.css.map */

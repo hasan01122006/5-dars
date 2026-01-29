@@ -1,0 +1,31 @@
+.build-section{
+    background-color: $dark-background-color;
+    align-items: center;
+}
+.build{
+    display: flex;
+    justify-content: space-between;
+    padding: 140px 0 140px;
+}
+.build__title-word{
+    width: 445px;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 48px;
+    letter-spacing: 0px;
+    color: $color-white;
+    padding-right: 125px;
+}
+.tearms{
+    align-items: center;
+    flex-direction: column;
+}
+.tearms__first{
+    display: flex;
+    justify-content: space-between;
+    
+}
+.tearms__second{
+    display: flex;
+    justify-content: space-between;
+}
